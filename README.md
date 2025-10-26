@@ -97,7 +97,7 @@ Of course. Here is an ASCII representation of the provided flowchart.
 
 ### 4.1 Validation Results
 - **SMAPE Score:** The final ensemble SMAPE was not explicitly calculated on a hold-out validation set. The individual models achieved the following 5-fold cross-validation SMAPE scores:
-    - Text Model CV SMAPE: **68.58%**
+    - Text Model CV SMAPE: **58.91%**
     - Image Model CV SMAPE (on items with images): **45.23%**
 - **Other Metrics:** Not calculated.
 
